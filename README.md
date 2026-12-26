@@ -8,4 +8,4 @@
 - 2 Liaison : Table ARP (adresses IP et MAC)
 - 1 Physique : État des cartes réseau
 
-## Chaque couche rassemble plusieurs exercices donnés par l’IA, consignes guidées : l’IA agit comme un professeur ( donc dans un but pédagogique )
+## Chaque couche rassemble plusieurs exercices donnés par l’IA, consignes guidées : l’IA agit comme un professeur ( dans un but pédagogique )
